@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flygram</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#100d20;color:white;font-family:Arial,sans-serif}
+header{padding:25px 20px;background:linear-gradient(120deg,#5428a8,#1766b5)}
+h1{margin:0;font-size:30px}
+header p{margin:7px 0 0;color:#ddd}
+.search{margin:18px;padding:14px;border:1px solid #ffffff25;border-radius:16px;background:#ffffff12;color:white;width:calc(100% - 36px)}
+.chat{display:flex;align-items:center;gap:13px;padding:16px 20px;border-bottom:1px solid #ffffff12}
+.avatar{width:49px;height:49px;border-radius:50%;background:linear-gradient(135deg,#a45aff,#267bff);display:grid;place-items:center;font-size:21px}
+.info{flex:1}
+.info p{margin:5px 0 0;color:#aaa;font-size:13px}
+button{border:0;border-radius:14px;padding:12px 17px;background:#7846d8;color:white;font-size:15px}
+footer{position:fixed;bottom:0;left:0;right:0;padding:14px;background:#19142beF;display:flex;justify-content:space-around}
+main{padding-bottom:75px}
+</style>
+</head>
+<body>
+<header>
+<h1>✈ Flygram</h1>
+<p>Твой Telegram в новом стиле</p>
+</header>
+<input class="search" placeholder="Поиск чатов...">
+<main>
+<div class="chat"><div class="avatar">👑</div><div class="info"><b>Flygram</b><p>Добро пожаловать!</p></div></div>
+<div class="chat"><div class="avatar">🌸</div><div class="info"><b>Избранное</b><p>Твои сохранённые сообщения</p></div></div>
+<div class="chat"><div class="avatar">🎮</div><div class="info"><b>Игровой чат</b><p>Здесь пока пусто</p></div></div>
+</main>
+<footer>
+<button onclick="alert('Главная')">Чаты</button>
+<button onclick="alert('Профиль Flygram')">Профиль</button>
+<button onclick="alert('Настройки Flygram')">Настройки</button>
+</footer>
+</body>
+</html>
